@@ -1,0 +1,55 @@
+{
+  "aestheticStyle": "default",
+  "menuCommands": [
+    {
+      "id": "cmenu-plugin:editor:toggle-bold",
+      "name": "cMenu: Toggle bold",
+      "icon": "bold-glyph"
+    },
+    {
+      "id": "cmenu-plugin:editor:toggle-italics",
+      "name": "cMenu: Toggle italics",
+      "icon": "italic-glyph"
+    },
+    {
+      "id": "cmenu-plugin:editor:toggle-strikethrough",
+      "name": "cMenu: Toggle strikethrough",
+      "icon": "strikethrough-glyph"
+    },
+    {
+      "id": "cmenu-plugin:underline",
+      "name": "cMenu: Toggle underline",
+      "icon": "underline-glyph"
+    },
+    {
+      "id": "editor:toggle-highlight",
+      "name": "高亮/取消高亮",
+      "icon": "lucide-highlighter"
+    },
+    {
+      "id": "editor:set-heading-2",
+      "name": "设为小标题 2",
+      "icon": "heading-glyph"
+    },
+    {
+      "id": "editor:set-heading-3",
+      "name": "设为小标题 3",
+      "icon": "heading-glyph"
+    },
+    {
+      "id": "editor:set-heading-4",
+      "name": "设为小标题 4",
+      "icon": "heading-glyph"
+    },
+    {
+      "id": "editor:toggle-code",
+      "name": "代码块",
+      "icon": "lucide-code-2"
+    }
+  ],
+  "appendMethod": "body",
+  "shouldShowMenuOnSelect": false,
+  "cMenuVisibility": true,
+  "cMenuBottomValue": 4.25,
+  "cMenuNumRows": 9
+}

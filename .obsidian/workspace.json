@@ -1,0 +1,237 @@
+{
+  "main": {
+    "id": "a35c1de12b649c6e",
+    "type": "split",
+    "children": [
+      {
+        "id": "48435614615494c9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "28685d3e022f847a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00大学/矫正平台/服务器.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "服务器"
+            }
+          },
+          {
+            "id": "0512232186ac80c7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00web开发/苍穹外卖/苍穹外卖-day03.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "苍穹外卖-day03"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "9bfb2d5e034425f3",
+    "type": "split",
+    "children": [
+      {
+        "id": "c7ba91c20992a4c6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6bfa5d342091db52",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "4fdae1395031220d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "alt",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "byModifiedTime"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "4f9cdea7a0d615cc",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "e8d03de60155c6bc",
+    "type": "split",
+    "children": [
+      {
+        "id": "7e4e0d0e24b45746",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bdf552ffdc1e4d21",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "00大学/java/0 全栈概览.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "0 全栈概览 的反向链接列表"
+            }
+          },
+          {
+            "id": "6c85d37ed16ea8f3",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "03 IT相关/数据结构.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "数据结构 的出链列表"
+            }
+          },
+          {
+            "id": "52d47f44aaf11498",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "1bffeb8ce84517cc",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "03 IT相关/数据结构.md"
+              },
+              "icon": "lucide-list",
+              "title": "数据结构 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:新建数据库": false,
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false
+    }
+  },
+  "active": "0512232186ac80c7",
+  "lastOpenFiles": [
+    "00web开发/JAVAEE/JAVAEE 1.md",
+    "01 日记-此间每一寸时光，雕刻你我未来模样/2025-11-19.md",
+    "gitignore.txt",
+    "新建 文本文档.txt",
+    "01 日记-此间每一寸时光，雕刻你我未来模样/2025-10-22.md",
+    "01 日记-此间每一寸时光，雕刻你我未来模样/2024-06-19.md",
+    "01 日记-此间每一寸时光，雕刻你我未来模样/2024-06-27.md",
+    "01 日记-此间每一寸时光，雕刻你我未来模样/2024-07-05.md",
+    "01 日记-此间每一寸时光，雕刻你我未来模样/2024-06-12.md",
+    "01 日记-此间每一寸时光，雕刻你我未来模样/2024-06-03.md",
+    "01 日记-此间每一寸时光，雕刻你我未来模样/2024-05-31.md",
+    "01 日记-此间每一寸时光，雕刻你我未来模样/2024-05-30.md",
+    "00大学/矫正平台/mqttx.md",
+    "03 语言学习/1英语/六级.md",
+    "01 生活指南/物品管理.md",
+    "01 生活指南/01个人管理.md",
+    "00web开发/若依/00 开始.md",
+    "00 捉虫日志/8080被占用脚本.md",
+    "00web开发/苍穹外卖/苍穹外卖-day07.md",
+    "00web开发/若依/01 功能.md",
+    "00web开发/若依/02 源码.md",
+    "00web开发/苍穹外卖/苍穹外卖-day03.md",
+    "00web开发/苍穹外卖/苍穹外卖-day02.md",
+    "00web开发/苍穹外卖/苍穹外卖-day06.md",
+    "00web开发/苍穹外卖/苍穹外卖-day05.md",
+    "10086附件/Pasted image 20260115095003.png",
+    "10086附件/Pasted image 20260114205505.png",
+    "00web开发/苍穹外卖/苍穹外卖-day10.md",
+    "00web开发/苍穹外卖/苍穹外卖-day08.md",
+    "00web开发/若依/03 二次开发示例.md",
+    "10086附件/Pasted image 20260113204733.png",
+    "10086附件/Pasted image 20260113204638.png",
+    "10086附件/Pasted image 20260113204524.png",
+    "10086附件/Pasted image 20260113203141.png",
+    "10086附件/Pasted image 20260113203119.png",
+    "10086附件/Pasted image 20251109212801.png",
+    "10086附件/Pasted image 20260113094631.png",
+    "10086附件/Pasted image 20260113090929.png",
+    "10086附件/assets/assets",
+    "00web开发/苍穹外卖/assets",
+    "00web开发/苍穹外卖",
+    "00大学/os",
+    "00web开发/JAVA",
+    "00web开发/工具",
+    "00web开发/若依",
+    "00web开发/八股",
+    "未命名 1.canvas",
+    "未命名.canvas",
+    "2024年度/未命名.canvas",
+    "Untitled.canvas",
+    "Untitled 2.canvas",
+    "Untitled 1.canvas"
+  ]
+}
