@@ -8,49 +8,20 @@
         "type": "tabs",
         "children": [
           {
-            "id": "28685d3e022f847a",
+            "id": "7f089957aceeafac",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00大学/矫正平台/服务器.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "服务器"
-            }
-          },
-          {
-            "id": "0512232186ac80c7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00web开发/苍穹外卖/苍穹外卖-day03.md",
+                "file": "ca 项目/苍穹外卖/苍穹外卖-day03.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
               "title": "苍穹外卖-day03"
             }
-          },
-          {
-            "id": "ef235c022af68f56",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00web开发/ALL IN RAG/chapter1/01_RAG_intro.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "01_RAG_intro"
-            }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -70,7 +41,7 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": true
               },
               "icon": "lucide-folder-closed",
               "title": "文件列表"
@@ -82,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "线程",
+                "query": "ssl",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -193,54 +164,54 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "6bfa5d342091db52",
+  "active": "7f089957aceeafac",
   "lastOpenFiles": [
-    "00web开发/RAG.md",
-    "00web开发/ALL IN RAG/en/chapter1/images/1_4_3.png",
-    "00web开发/ALL IN RAG/en/chapter1/images/1_4_2.png",
-    "00web开发/ALL IN RAG/en/chapter1/images/1_4_1.png",
-    "00web开发/ALL IN RAG/en/chapter1/images/1_2_9.webp",
-    "00web开发/ALL IN RAG/en/chapter1/images/1_2_8.webp",
-    "00web开发/ALL IN RAG/en/chapter1/images/1_2_7.webp",
-    "00web开发/ALL IN RAG/en/chapter1/images/1_2_6.webp",
-    "00web开发/ALL IN RAG/en/chapter1/images/1_2_5.webp",
-    "00web开发/ALL IN RAG/en/chapter1/images/1_2_4.webp",
-    "00web开发/ALL IN RAG/en/chapter1/images/1_2_3.webp",
-    "00web开发/ALL IN RAG/en/chapter1/images",
-    "00web开发/ALL IN RAG/en/chapter1/01_RAG_intro.md",
-    "00web开发/ALL IN RAG/en/chapter1/03_get_start_rag.md",
-    "00web开发/ALL IN RAG/en/chapter1/02_preparation.md",
-    "00web开发/ALL IN RAG/en/_sidebar.md",
-    "00web开发/ALL IN RAG/en/README.md",
-    "00web开发/ALL IN RAG/en/chapter1",
-    "00web开发/ALL IN RAG/en",
-    "00web开发/ALL IN RAG/chapter9/04_intelligent_query_routing.md",
-    "00web开发/ALL IN RAG/chapter9/images",
-    "00web开发/ALL IN RAG/chapter9/02_graph_data_modeling.md",
-    "00web开发/ALL IN RAG/chapter9/03_index_construction.md",
-    "00web开发/ALL IN RAG/chapter9/01_graph_rag_architecture.md",
-    "00web开发/ALL IN RAG/chapter9",
-    "00web开发/ALL IN RAG/chapter8/04_generation_sys.md",
-    "00web开发/ALL IN RAG/chapter8/images",
-    "00web开发/ALL IN RAG/chapter8/03_index_retrieval.md",
-    "00web开发/ALL IN RAG/chapter8/02_data_preparation.md",
-    "00web开发/ALL IN RAG/chapter8/01_env_architecture.md",
-    "00web开发/ALL IN RAG/chapter8",
-    "00web开发/ALL IN RAG/chapter7/20_kg_rag.md",
-    "00web开发/ALL IN RAG/chapter7/images",
-    "00web开发/ALL IN RAG/chapter7",
-    "00web开发/ALL IN RAG/chapter6/19_common_tools.md",
-    "00web开发/ALL IN RAG/chapter6/images",
-    "00web开发/ALL IN RAG/chapter6/18_system_evaluation.md",
-    "00web开发/ALL IN RAG/chapter4/15_advanced_retrieval_techniques.md",
-    "00web开发/ALL IN RAG/chapter4/13_text2sql.md",
-    "00web开发/ALL IN RAG/chapter4/14_query_rewriting.md",
-    "00web开发/ALL IN RAG/chapter4/12_query_construction.md",
-    "00web开发/ALL IN RAG/chapter4/11_hybrid_search.md",
-    "00web开发/ALL IN RAG/chapter3/10_index_optimization.md",
-    "00web开发/ALL IN RAG/chapter3/09_milvus.md",
-    "00web开发/ALL IN RAG/chapter3/07_multimodal_embedding.md",
-    "00web开发/ALL IN RAG/chapter3/08_vector_db.md",
+    "a大学/矫正平台/服务器.md",
+    "a 捉虫日志/8080被占用脚本.md",
+    "b算法/0 hot100/6 二分.md",
+    "b算法/0 hot100/7 堆栈.md",
+    "b算法/0 hot100/2 树.md",
+    "b算法/0 hot100/5 图论.md",
+    "a面经/项目-矫正平台.md",
+    "a面经/项目-oomall.md",
+    "a面经/八股/美团AI面.md",
+    "a面经/八股/Redis.md",
+    "a面经/八股/MySQL.md",
+    "a面经/技术栈.md",
+    "a面经/八股/消息队列.md",
+    "a面经/面经/260514美团后端一面.md",
+    "b算法/0 hot100/1 线性.md",
+    "a大学/OOAD/项目.md",
+    "a面经/其它.md",
+    "a面经/八股/JUC.md",
+    "a大学/OOAD/领域模型.md",
+    "a大学/OOAD/函数式编程.md",
+    "a大学/OOAD/概要设计.md",
+    "a大学/java/OOAD.md",
+    "a面经/面经/260506 字节一面.md",
+    "a面经/八股/0 高频.md",
+    "a面经/面试.md",
+    "10086附件/Pasted image 20260512154544.png",
+    "10086附件/Pasted image 20260511210122.png",
+    "10086附件/Pasted image 20260511205539.png",
+    "10086附件/Pasted image 20260511185438.png",
+    "10086附件/Pasted image 20260511185350.png",
+    "10086附件/Pasted image 20260511185154.png",
+    "a面经/面经/260509特步.md",
+    "10086附件/Pasted image 20260511165452.png",
+    "10086附件/Pasted image 20260511165321.png",
+    "10086附件/Pasted image 20260511151247.png",
+    "10086附件/Pasted image 20260511122423.png",
+    "a面经/面经",
+    "b算法/输入输出",
+    "b算法/真题",
+    "b算法/0 hot100",
+    "010算法",
+    "bb web开发/存储/本地缓存",
+    "bb web开发/存储/influxDB",
+    "ca 项目",
+    "10086附件/7.3 Spring中的AOP.pdf",
+    "10086附件/9.4 RocketMQ工程代码分析.pdf",
     "未命名 1.canvas",
     "未命名.canvas",
     "2024年度/未命名.canvas",
